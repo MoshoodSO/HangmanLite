@@ -68,9 +68,11 @@ HangmanLite/
 
 For questions or suggestions, kindly reach out.
 
-- Author: Shoyombo Moshood Olanrewaju
-- Connect: [Shoyombo Moshood](https://www.linkedin.com/in/shoyombo-moshood-582003126)
-- Portfolio: [Shoyombo Moshood](https://moshoodso.vercel.app/)
+- Name: Shoyombo Moshood Olanrewaju
+- GitHub: https://github.com/MoshoodSO
+- LinkedIn: https://www.linkedin.com/in/shoyombo-moshood-582003126
+- Personal site: https://moshoodso.vercel.app/
+- Email: shoyombomoshood1@gmail.com
 
 
 Enjoy playing HangmanLite! 🎮
